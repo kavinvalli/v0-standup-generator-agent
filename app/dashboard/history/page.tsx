@@ -33,7 +33,7 @@ export default async function HistoryPage() {
   }, {} as Record<string, Standup[]>)
 
   return (
-    <div className="container mx-auto py-8">
+    <div className="container py-8">
       <div className="mb-8">
         <h1 className="text-2xl font-bold tracking-tight">Standup History</h1>
         <p className="text-muted-foreground">
