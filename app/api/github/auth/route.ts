@@ -30,5 +30,5 @@ export async function GET() {
   authUrl.searchParams.set("scope", scope);
   authUrl.searchParams.set("state", state);
 
-  return NextResponse.json({ url: authUrl.toString() });
+  return NextResponse.redirect(authUrl.toString());
 }
