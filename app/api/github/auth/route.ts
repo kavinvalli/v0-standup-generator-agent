@@ -20,7 +20,8 @@ export async function GET() {
     );
   }
 
-  const redirectUri = `${process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000"}/api/github/callback`;
+  const baseUrl = (process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000").replace(/\/$/, "");
+  const redirectUri = `${baseUrl}/api/github/callback`;
   const scope = "repo read:user user:email";
   const state = user.id; // Use user ID as state for verification
 
